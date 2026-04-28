@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* NAVIGATION */
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* SECTIONS */
+section {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 30px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* TEXT */
+h2 {
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* CONTACT */
+#contact {
+    background: rgba(0, 0, 0, 0.3);
+}
